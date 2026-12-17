@@ -1,0 +1,14 @@
+venv/
+venv_gensim/
+.venv/
+chroma_food_db/
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code personal setting
+.vscode/
+.env
+*.env
